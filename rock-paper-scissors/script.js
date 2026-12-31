@@ -27,3 +27,33 @@ function playaround(Humanchoices, computerChoice) {
 const result = playaround(Humanchoices, computerChoice);
 console.log(result);
 
+const rock = document.createElement("button");
+const papper = document.createElement("button");
+const scissor = document.createElement("button");
+
+rock.textContent = "rock";
+papper.textContent = "papper";
+scissor.textContent = "scissor";
+
+document.body.append(rock, papper,scissor);
+
+rock.addEventListener("click",gethumanchoice)
+papper.addEventListener("click",playaround)
+scissor.addEventListener("click",playaround)
+
+const mainresult=document.querySelector('#result')
+
+rock.addEventListener("click", function () {
+    const humanChoice = "rock";
+    console.log(humanChoice);
+    const computerChoice=getComputerChoice();
+    console.log(computerChoice)
+});
+papper.addEventListener("click", function () {
+    const selectedMove = "papper";
+    console.log(selectedMove);
+});
+scissor.addEventListener("click", function () {
+    const Move = "scissor";
+    console.log(Move);
+});
